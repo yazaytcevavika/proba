@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Клуб Одноклубники — Общество друзей для общения и поддержки</title>
+    <meta name="description" content="Клуб Одноклубники: сообщество для людей 45+, объединяющее близких по духу. Найдите свое общество друзей и забудьте об одиночестве.">
+    <meta name="keywords" content="клуб одноклубники, общество друзей, досуг 45 плюс, общение для взрослых">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #e67e22;
+            --bg-light: #f9f9f9;
+            --text-main: #333;
+            --text-muted: #666;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-main);
+            background-color: var(--white);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h1, h2, h3 {
+            line-height: 1.2;
+            color: var(--primary);
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--white);
+            padding: 16px 32px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://via.placeholder.com/1920x1080') no-repeat center center/cover;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 56px);
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Approach */
+        .approach {
+            background: var(--bg-light);
+            text-align: center;
+        }
+
+        .approach h2 { margin-bottom: 20px; }
+        .approach p { max-width: 800px; margin: 0 auto; color: var(--text-muted); font-size: 18px; }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            padding: 40px;
+            background: var(--white);
+            border: 1px solid #eee;
+            border-radius: 12px;
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        /* Cases */
+        .case-study {
+            margin-bottom: 40px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .case-img {
+            flex: 1 1 400px;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .case-img img { width: 100%; display: block; }
+
+        .case-content { flex: 1 1 400px; }
+
+        /* FAQ */
+        .faq-item {
+            border-bottom: 1px solid #eee;
+            padding: 20px 0;
+            cursor: pointer;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            display: none;
+            padding-top: 15px;
+            color: var(--text-muted);
+        }
+
+        /* Contact Form */
+        .contact-section { background: var(--primary); color: var(--white); }
+        .contact-section h2 { color: var(--white); margin-bottom: 30px; }
+
+        .contact-form {
+            max-width: 600px;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            color: var(--text-main);
+        }
+
+        .form-group { margin-bottom: 20px; }
+
+        label { display: block; margin-bottom: 8px; font-weight: 600; }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 14px;
+        }
+
+        .checkbox-group input { width: auto; margin-top: 4px; }
+
+        /* Responsive - iPhone focus */
+        @media (max-width: 768px) {
+            section { padding: 60px 0; }
+            .hero { height: 70vh; }
+            .contact-form { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Клуб «Одноклубники»</h1>
+            <p>Больше, чем просто встречи. Это ваше новое общество друзей, где ценят каждого.</p>
+            <a href="#contact" class="btn">Присоединиться к нам</a>
+        </div>
+    </header>
+
+    <section class="approach">
+        <div class="container">
+            <h2>Почему мы?</h2>
+            <p>Мы создали пространство для людей, которые ценят качественное общение, общие интересы и искреннюю поддержку. В 45 лет жизнь только открывает новые грани, когда рядом есть единомышленники.</p>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 40px;">Наши направления</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Тематические встречи</h3>
+                    <p>Регулярные ужины и дискуссии в уютных локациях города.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Совместные путешествия</h3>
+                    <p>Тщательно продуманные маршруты в компании близких по духу людей.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Культурный досуг</h3>
+                    <p>Походы в театры, на выставки и закрытые лекции экспертов.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: var(--bg-light);">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 50px;">Истории наших участников</h2>
+            <div class="case-study">
+                <div class="case-img"><img src="https://via.placeholder.com/600x400" alt="История успеха"></div>
+                <div class="case-content">
+                    <h3>Как Андрей нашел единомышленников</h3>
+                    <p>«После переезда я чувствовал себя одиноко. В клубе я нашел не просто знакомых, а настоящих друзей, с которыми мы теперь каждые выходные играем в шахматы и путешествуем». </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 40px;">Вопросы и ответы</h2>
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">Как вступить в клуб? <span>+</span></div>
+                <div class="faq-answer">Достаточно оставить заявку на сайте. Мы свяжемся с вами для небольшого знакомства, чтобы понять ваши интересы.</div>
+            </div>
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">Какой средний возраст участников? <span>+</span></div>
+                <div class="faq-answer">Большинству наших участников от 40 до 55 лет. Это люди со сложившимися взглядами на жизнь и схожими ценностями.</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container" style="display: flex; flex-direction: column; align-items: center;">
+            <h2>Стать частью общества</h2>
+            <form class="contact-form" id="feedbackForm">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+7 (999) 000-00-00" required>
+                </div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="policy" required>
+                    <label for="policy">Я согласен на обработку персональных данных в соответствии с ФЗ-152</label>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Отправить заявку</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="padding: 40px 0; text-align: center; font-size: 14px; color: var(--text-muted);">
+        <p>&copy; 2026 Клуб «Одногоклубники». Все права защищены.</p>
+    </footer>
+
+    <script>
+        // FAQ Accordion
+        function toggleFaq(element) {
+            const answer = element.querySelector('.faq-answer');
+            const span = element.querySelector('span');
+            if (answer.style.display === "block") {
+                answer.style.display = "none";
+                span.innerText = "+";
+            } else {
+                answer.style.display = "block";
+                span.innerText = "-";
+            }
+        }
+
+        // Form Submission
+        document.getElementById('feedbackForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо! Ваша заявка принята. Мы свяжемся с вами в ближайшее время.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
